@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+    <style>
+      .box{fill:#ffffff;stroke:#94a3b8;stroke-width:1.2}
+      .key{fill:#eef2ff;stroke:#6366f1;stroke-width:1.4}
+      .db{fill:#ecfdf5;stroke:#10b981;stroke-width:1.4}
+      .llm{fill:#fff7ed;stroke:#f97316;stroke-width:1.4}
+      .t{font-size:14px;font-weight:600;fill:#0f172a}
+      .s{font-size:11.5px;fill:#475569}
+      .lane{font-size:12px;font-weight:700;fill:#64748b;letter-spacing:.08em}
+      .l{stroke:#475569;stroke-width:1.4;fill:none;marker-end:url(#a)}
+      .e{font-size:11px;fill:#334155}
+    </style>
+  </defs>
+  <rect width="960" height="470" rx="14" fill="#f8fafc"/>
+
+  <!-- Indexing lane -->
+  <text x="24" y="34" class="lane">INDEXING  ·  mrag.ingest</text>
+  <rect x="24" y="50" width="170" height="64" rx="8" class="box"/>
+  <text x="109" y="77" text-anchor="middle" class="t">Documents</text>
+  <text x="109" y="96" text-anchor="middle" class="s">data/corpus · IT + EN</text>
+
+  <rect x="234" y="50" width="170" height="64" rx="8" class="box"/>
+  <text x="319" y="77" text-anchor="middle" class="t">Chunker</text>
+  <text x="319" y="96" text-anchor="middle" class="s">90 words, 20 overlap</text>
+
+  <rect x="444" y="50" width="190" height="64" rx="8" class="key"/>
+  <text x="539" y="77" text-anchor="middle" class="t">BGE-M3 encoder</text>
+  <text x="539" y="96" text-anchor="middle" class="s">dense + sparse per chunk</text>
+
+  <path d="M194 82 H230" class="l"/>
+  <path d="M404 82 H440" class="l"/>
+  <path d="M634 82 H700 V170" class="l"/>
+  <text x="708" y="128" class="e">upsert</text>
+
+  <!-- Qdrant -->
+  <rect x="640" y="174" width="296" height="116" rx="10" class="db"/>
+  <text x="788" y="198" text-anchor="middle" class="t">Qdrant collection</text>
+  <rect x="656" y="212" width="124" height="62" rx="6" fill="#ffffff" stroke="#10b981"/>
+  <text x="718" y="237" text-anchor="middle" class="t" font-size="13">dense</text>
+  <text x="718" y="256" text-anchor="middle" class="s">1024-d, cosine</text>
+  <rect x="796" y="212" width="124" height="62" rx="6" fill="#ffffff" stroke="#10b981"/>
+  <text x="858" y="237" text-anchor="middle" class="t" font-size="13">sparse</text>
+  <text x="858" y="256" text-anchor="middle" class="s">lexical + IDF</text>
+
+  <!-- Query lane -->
+  <text x="24" y="168" class="lane">QUERY  ·  FastAPI POST /ask</text>
+  <rect x="24" y="190" width="170" height="64" rx="8" class="box"/>
+  <text x="109" y="217" text-anchor="middle" class="t">Question</text>
+  <text x="109" y="236" text-anchor="middle" class="s">Italian or English</text>
+
+  <rect x="234" y="190" width="190" height="64" rx="8" class="key"/>
+  <text x="329" y="217" text-anchor="middle" class="t">BGE-M3 encoder</text>
+  <text x="329" y="236" text-anchor="middle" class="s">same model as indexing</text>
+
+  <rect x="456" y="190" width="160" height="64" rx="8" class="box"/>
+  <text x="536" y="217" text-anchor="middle" class="t">Hybrid query</text>
+  <text x="536" y="236" text-anchor="middle" class="s">prefetch dense + sparse</text>
+
+  <path d="M194 222 H230" class="l"/>
+  <path d="M424 222 H452" class="l"/>
+  <path d="M616 222 H636" class="l"/>
+
+  <rect x="640" y="320" width="296" height="56" rx="8" class="key"/>
+  <text x="788" y="344" text-anchor="middle" class="t">Reciprocal Rank Fusion</text>
+  <text x="788" y="362" text-anchor="middle" class="s">top-k chunks with scores</text>
+  <path d="M788 290 V316" class="l"/>
+
+  <rect x="400" y="320" width="200" height="56" rx="8" class="box"/>
+  <text x="500" y="344" text-anchor="middle" class="t">Grounded prompt</text>
+  <text x="500" y="362" text-anchor="middle" class="s">numbered sources, reply language</text>
+  <path d="M640 348 H604" class="l"/>
+
+  <rect x="160" y="320" width="200" height="56" rx="8" class="llm"/>
+  <text x="260" y="344" text-anchor="middle" class="t">Local LLM via Ollama</text>
+  <text x="260" y="362" text-anchor="middle" class="s">no external API</text>
+  <path d="M400 348 H364" class="l"/>
+
+  <rect x="24" y="400" width="336" height="52" rx="8" class="box"/>
+  <text x="192" y="422" text-anchor="middle" class="t">JSON answer</text>
+  <text x="192" y="440" text-anchor="middle" class="s">text · cited sources [n] · per-stage timings (ms)</text>
+  <path d="M260 376 V396" class="l"/>
+
+  <text x="936" y="456" text-anchor="end" class="s">Offline fallbacks for tests/CI: HashingEmbedder + ExtractiveGenerator</text>
+</svg>
