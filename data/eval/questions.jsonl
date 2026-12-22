@@ -1,0 +1,24 @@
+{"id": "q01", "lang": "en", "cross_lingual": false, "question": "How many days in advance do I need to submit a travel request?", "expected_doc": "en_travel_expenses", "answer_contains": ["five"]}
+{"id": "q02", "lang": "en", "cross_lingual": false, "question": "What is the daily meal allowance when travelling abroad?", "expected_doc": "en_travel_expenses", "answer_contains": ["60"]}
+{"id": "q03", "lang": "en", "cross_lingual": false, "question": "What is the hotel limit per night in Italy?", "expected_doc": "en_travel_expenses", "answer_contains": ["140"]}
+{"id": "q04", "lang": "en", "cross_lingual": false, "question": "Within how many days must expense claims be submitted?", "expected_doc": "en_travel_expenses", "answer_contains": ["30"]}
+{"id": "q05", "lang": "en", "cross_lingual": false, "question": "How long must a company password be?", "expected_doc": "en_it_security", "answer_contains": ["14"]}
+{"id": "q06", "lang": "en", "cross_lingual": false, "question": "Who do I contact if my laptop is stolen and how quickly?", "expected_doc": "en_it_security", "answer_contains": ["4040"]}
+{"id": "q07", "lang": "en", "cross_lingual": false, "question": "Can I upload customer data to a public AI chatbot?", "expected_doc": "en_it_security", "answer_contains": ["not"]}
+{"id": "q08", "lang": "en", "cross_lingual": false, "question": "How many days per week can I work from home?", "expected_doc": "en_remote_work", "answer_contains": ["three"]}
+{"id": "q09", "lang": "en", "cross_lingual": false, "question": "Which days are team office days?", "expected_doc": "en_remote_work", "answer_contains": ["Tuesday"]}
+{"id": "q10", "lang": "en", "cross_lingual": false, "question": "How much is the home office allowance?", "expected_doc": "en_remote_work", "answer_contains": ["400"]}
+{"id": "q11", "lang": "it", "cross_lingual": false, "question": "Quanti giorni di ferie matura un dipendente a tempo pieno?", "expected_doc": "it_ferie_permessi", "answer_contains": ["26"]}
+{"id": "q12", "lang": "it", "cross_lingual": false, "question": "Con quanto anticipo devo chiedere le ferie?", "expected_doc": "it_ferie_permessi", "answer_contains": ["dieci"]}
+{"id": "q13", "lang": "it", "cross_lingual": false, "question": "Entro che ora devo avvisare il responsabile se sono malato?", "expected_doc": "it_ferie_permessi", "answer_contains": ["9:00"]}
+{"id": "q14", "lang": "it", "cross_lingual": false, "question": "Quanti giorni di congedo spettano per il matrimonio?", "expected_doc": "it_ferie_permessi", "answer_contains": ["15"]}
+{"id": "q15", "lang": "it", "cross_lingual": false, "question": "Quanto vale il buono pasto giornaliero?", "expected_doc": "it_buoni_pasto_welfare", "answer_contains": ["8"]}
+{"id": "q16", "lang": "it", "cross_lingual": false, "question": "A quanto ammonta il credito welfare annuale?", "expected_doc": "it_buoni_pasto_welfare", "answer_contains": ["600"]}
+{"id": "q17", "lang": "it", "cross_lingual": false, "question": "Quanto viene rimborsato dell'abbonamento ATV?", "expected_doc": "it_buoni_pasto_welfare", "answer_contains": ["50"]}
+{"id": "q18", "lang": "it", "cross_lingual": false, "question": "Quanto dura il periodo di prova per gli impiegati?", "expected_doc": "it_onboarding", "answer_contains": ["sei"]}
+{"id": "q19", "lang": "it", "cross_lingual": false, "question": "Quali corsi sono obbligatori nella prima settimana?", "expected_doc": "it_onboarding", "answer_contains": ["GDPR"]}
+{"id": "q20", "lang": "it", "cross_lingual": true, "question": "Qual è il limite per l'hotel all'estero nell'Unione Europea?", "expected_doc": "en_travel_expenses", "answer_contains": ["180"]}
+{"id": "q21", "lang": "it", "cross_lingual": true, "question": "Per quanti giorni all'anno posso lavorare da un altro paese UE?", "expected_doc": "en_remote_work", "answer_contains": ["20"]}
+{"id": "q22", "lang": "it", "cross_lingual": true, "question": "Entro quando va completata la formazione sulla sicurezza informatica?", "expected_doc": "en_it_security", "answer_contains": ["31 March"]}
+{"id": "q23", "lang": "en", "cross_lingual": true, "question": "How many paid leave days do I get for my wedding?", "expected_doc": "it_ferie_permessi", "answer_contains": ["15"]}
+{"id": "q24", "lang": "en", "cross_lingual": true, "question": "What is the value of the daily meal voucher?", "expected_doc": "it_buoni_pasto_welfare", "answer_contains": ["8"]}
