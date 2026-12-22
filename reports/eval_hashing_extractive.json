@@ -1,0 +1,112 @@
+{
+  "retrieval": {
+    "dense": {
+      "all": {
+        "n": 24,
+        "hit@1": 0.792,
+        "hit@3": 0.833,
+        "mrr@5": 0.826
+      },
+      "same_language": {
+        "n": 19,
+        "hit@1": 0.947,
+        "hit@3": 1.0,
+        "mrr@5": 0.965
+      },
+      "cross_lingual": {
+        "n": 5,
+        "hit@1": 0.2,
+        "hit@3": 0.2,
+        "mrr@5": 0.3
+      }
+    },
+    "sparse": {
+      "all": {
+        "n": 24,
+        "hit@1": 0.792,
+        "hit@3": 0.792,
+        "mrr@5": 0.802
+      },
+      "same_language": {
+        "n": 19,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "mrr@5": 1.0
+      },
+      "cross_lingual": {
+        "n": 5,
+        "hit@1": 0.0,
+        "hit@3": 0.0,
+        "mrr@5": 0.05
+      }
+    },
+    "hybrid": {
+      "all": {
+        "n": 24,
+        "hit@1": 0.833,
+        "hit@3": 0.833,
+        "mrr@5": 0.854
+      },
+      "same_language": {
+        "n": 19,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "mrr@5": 1.0
+      },
+      "cross_lingual": {
+        "n": 5,
+        "hit@1": 0.2,
+        "hit@3": 0.2,
+        "mrr@5": 0.3
+      }
+    }
+  },
+  "answers": {
+    "answer_contains_rate": 0.792,
+    "latency_ms": {
+      "embed": {
+        "p50": 0.08,
+        "p95": 0.12
+      },
+      "retrieve": {
+        "p50": 0.6,
+        "p95": 0.7
+      },
+      "generate": {
+        "p50": 0.11,
+        "p95": 0.14
+      },
+      "total": {
+        "p50": 0.81,
+        "p95": 0.89
+      }
+    },
+    "failures": [
+      {
+        "id": "q01",
+        "question": "How many days in advance do I need to submit a travel request?",
+        "answer": "All business travel must be approved in advance by the employee's line manager through the travel request form. [1]"
+      },
+      {
+        "id": "q21",
+        "question": "Per quanti giorni all'anno posso lavorare da un altro paese UE?",
+        "answer": "Ogni dipendente a tempo pieno matura 26 giorni di ferie all'anno, oltre a 32 ore di permessi retribuiti (ROL). [2]"
+      },
+      {
+        "id": "q22",
+        "question": "Entro quando va completata la formazione sulla sicurezza informatica?",
+        "answer": "Nella prima settimana sono obbligatori il corso sulla sicurezza sul lavoro (4 ore) e il corso sulla protezione dei dati personali (GDPR, 2 ore). [3]"
+      },
+      {
+        "id": "q23",
+        "question": "How many paid leave days do I get for my wedding?",
+        "answer": "Employees in eligible roles may work remotely up to three days per week. [1]"
+      },
+      {
+        "id": "q24",
+        "question": "What is the value of the daily meal voucher?",
+        "answer": "The daily meal allowance is 45 euros in Italy and 60 euros abroad. [2]"
+      }
+    ]
+  }
+}
