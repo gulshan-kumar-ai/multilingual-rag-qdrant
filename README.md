@@ -6,17 +6,7 @@ An Italian/English question-answering service over internal documents. It uses *
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    Q[Question IT/EN] --> E[BGE-M3 encoder]
-    E -->|dense 1024-d| D[(Qdrant: dense)]
-    E -->|sparse lexical weights| S[(Qdrant: sparse + IDF)]
-    D --> F[RRF fusion]
-    S --> F
-    F --> P[Grounded prompt with numbered sources]
-    P --> L[Local LLM via Ollama]
-    L --> A[Answer with citations + timings]
-```
+![Architecture: indexing and query paths through BGE-M3, Qdrant hybrid search with RRF, and a local LLM via Ollama](docs/architecture.svg)
 
 | Component | Choice | Why |
 |---|---|---|
